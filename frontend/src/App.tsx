@@ -42,7 +42,7 @@ export default function App() {
                 <h1 className="text-lg font-black tracking-tight text-white flex items-center gap-1.5">
                   Think9
                 </h1>
-                <p className="text-[10px] text-slate-400 font-mono tracking-wider">QUALITY HUB</p>
+                <p className="text-[10px] text-slate-400 font-mono tracking-wider">QUALITY HUB <span className="ml-2 text-indigo-400 bg-indigo-500/10 px-1.5 py-0.5 rounded-full font-bold">v1.1</span></p>
               </div>
             </div>
 

@@ -28,6 +28,10 @@ app.add_middleware(
 # ChromaDB collection
 collection = chroma_client.get_or_create_collection(name="feedbacks")
 
+@app.get("/api/health")
+def health_check():
+    return {"status": "healthy", "version": "1.1.0"}
+
 class StatusUpdate(BaseModel):
     status: str
 
